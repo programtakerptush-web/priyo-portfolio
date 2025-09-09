@@ -1,0 +1,394 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Header styles */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+.general-style {
+    font-family: "Open Sans", sans-serif;
+}
+
+
+
+
+/* header styles  */
+.header {
+    background-image: url('images/developer.png'), url('images/header_bg.png');
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+    background-color: #FEFAED;
+    padding: 50px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px 50px 70px 150px;
+}
+
+.menu h2 {
+    font-size: 45px;
+    font-weight: 800;
+}
+
+.menu span {
+    color: #FD6E0A;
+}
+
+.menu ul {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.menu ul li {
+    list-style: none;
+}
+
+.menu ul li a {
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.btn-primary {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 15px 35px;
+    border: none;
+    background-color: #FD6E0A;
+    border-radius: 5px;
+    color: white;
+}
+
+.btn-simple {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 15px 50px;
+    border: 1px solid black;
+    background-color: #ececec;
+    border-radius: 5px;
+    color: black;
+    margin-left: 20px;
+}
+
+
+/* Banner Content styles */
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.banner-content {
+    margin: 80px 30px 0px 150px;
+    max-width: 580px;
+}
+
+.banner-greetings {
+    font-size: 45px;
+    font-weight: 500;
+    color: #474747;
+    margin-bottom: 15px;
+}
+
+.banner-title {
+    font-size: 55px;
+    font-weight: 800;
+    color: #181818;
+    margin-bottom: 20px;
+}
+
+.banner-description {
+    color: #2c2c2c;
+    margin-bottom: 40px;
+}
+
+
+.banner-profile-pic {
+    width: 580px;
+}
+
+
+/* about-items */
+.about-items {
+    max-width: 1140px;
+    margin: 0 auto;
+    background-color: #FEFAED;
+    margin-top: 30px;
+    padding: 80px 130px;
+}
+
+.about-content {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid black;
+}
+
+.about-title {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    padding-top: 10px;
+}
+
+.about-description {
+    text-align: center;
+    line-height: 1.7;
+    color: #757575;
+}
+
+.about-informations {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 50px;
+    text-align: center;
+}
+
+.about-info-title {
+    color: #757575;
+    font-size: 20px;
+}
+
+.about-info-description {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* what_I_do Style */
+
+.what_I_do {
+    text-align: center;
+    width: 910px;
+    margin: 0 auto;
+    margin-top: 150px;
+}
+
+.what_I_do h4 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.what_I_do p {
+    word-spacing: 3px;
+    line-height: 1.8;
+    font-size: 18px;
+    color: #757575;
+}
+
+/* skills styles */
+
+.skills {
+    display: flex;
+    width: 1140px;
+    margin: 0 auto;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.skill {
+    max-width: 202px;
+    border: none;
+    padding: 30px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    border-radius: 5px;
+}
+
+.skill-title {
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.skill-description {
+    margin-top: 30px;
+    color: #757575;
+    font-size: 16px;
+    line-height: 28px;
+}
+
+
+/* resume styles */
+
+.resume {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.resume>h2 {
+    text-align: center;
+    margin: 130px 0px;
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+}
+
+.resume-content-wrap {
+    display: flex;
+    margin: 0 auto;
+    width: 1140px;
+    justify-content: space-between;
+}
+
+.resume-content {
+    display: flex;
+    flex-direction: column;
+    width: 510px;
+}
+
+.resume-content-details {
+
+}
+.resume-content-details h1{
+    color: #474747;
+    font-size: 30px;
+    font-weight: bold;
+}
+.r-c-d-title {
+    color: rgba(71, 71, 71, 1);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.resume-content-details>h2 {
+    color: rgba(71, 71, 71, 1);
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.r-c-d-add{
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 700px;
+    color: #757575;
+}
+.r-c-d-des{
+    color: #757575;
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 28px;
+}
+
+.resume-btn{
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* footer styles */
+.footer{
+    background-color: #FEFAED;
+}
+ .footer-wrap{
+    display: flex;
+    max-width: 1140px;
+    justify-content:space-between ;
+    gap: 130px;
+    margin: 0px auto;
+    padding: 130px 230px;
+    margin-top: 130px;
+ }
+ .footer-content{
+ }
+.footer-content h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 28px;
+}
+.footer-title-description{
+    font-size: 16px;
+    line-height: 28px;
+    color: #474747;
+    margin-bottom: 30px;
+}
+.footer-social-icon img{
+    margin-right: 20px;
+}
+
+
+/* foooter form styles */
+
+form input[type="text"],[type="email"],textarea{
+    display: block;
+    width: 100%;
+    color: #FFFFFF;
+    font-size: 16px;
+    padding: 18px 30px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 24px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
